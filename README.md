@@ -1,16 +1,22 @@
-## Hi there 👋
+## Ariha Jamil
 
-<!--
-**arihajamil/arihajamil** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a BS Information Technology graduate from Lahore, Pakistan and currently learning AI and machine learning. I learn by building small projects, and this is where I keep them.
 
-Here are some ideas to get you started:
+Right now I'm working on getting better at model deployment and building apps around ML models.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Projects
+
+- **[Titanic Survival Prediction API](https://github.com/arihajamil/titanic-survival-prediction-api)**: a FastAPI service that predicts whether a passenger would have survived. I deployed it with Docker on Render. [Try it here](https://titanic-survival-prediction-api.onrender.com/docs).
+- **[AI Study Assistant](https://github.com/arihajamil/ai-study-assistant)**: upload your PDF notes, ask questions about them, and get MCQ quizzes. [Live app](https://YOUR-AI-STUDY-ASSISTANT-LINK.onrender.com).
+- **[Heart Disease Prediction](https://github.com/arihajamil/heart-disease-prediction)**: a classification model that predicts heart disease from patient data.
+- **[Heart Disease Prediction with Flask](https://github.com/arihajamil/heart-disease-prediction-flask)**: the same model wrapped in a small Flask web app.
+- **[Titanic EDA](https://github.com/arihajamil/titanic-eda)**: exploratory analysis of the Titanic dataset.
+- **[Airline Passengers Time Series](https://github.com/arihajamil/airline-passengers-time-series)**: time series analysis of monthly airline passenger numbers.
+
+### Tools I use
+
+Python, Pandas, NumPy, Scikit-learn, Matplotlib , Seaborn , Flask, FastAPI, Docker, Jupyter, Git
+
+### Contact
+
+[LinkedIn](www.linkedin.com/in/ariha-jamil-0a92813b6) · arihajamil.33@gmail.com
