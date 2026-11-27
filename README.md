@@ -7,7 +7,7 @@ Right now I'm working on getting better at model deployment and building apps ar
 ### Projects
 
 - **[Titanic Survival Prediction API](https://github.com/arihajamil/titanic-survival-prediction-api)**: a FastAPI service that predicts whether a passenger would have survived. I deployed it with Docker on Render. [Try it here](https://titanic-survival-prediction-api.onrender.com/docs).
-- **[AI Study Assistant](https://github.com/arihajamil/ai-study-assistant)**: upload your PDF notes, ask questions about them, and get MCQ quizzes. [(https://ai-study-assistant-ctvg.onrender.com)](https://YOUR-AI-STUDY-ASSISTANT-LINK.onrender.com).
+- **[AI Study Assistant](https://github.com/arihajamil/ai-study-assistant)**: upload your PDF notes, ask questions about them, and get MCQ quizzes. [(https://ai-study-assistant-ctvg.onrender.com)].
 - **[Heart Disease Prediction](https://github.com/arihajamil/heart-disease-prediction)**: a classification model that predicts heart disease from patient data.
 - **[Heart Disease Prediction with Flask](https://github.com/arihajamil/heart-disease-prediction-flask)**: the same model wrapped in a small Flask web app.
 - **[Titanic EDA](https://github.com/arihajamil/titanic-eda)**: exploratory analysis of the Titanic dataset.
