@@ -102,7 +102,7 @@ University of the Punjab
 ### 📫 Connect With Me
 
 - **GitHub:** https://github.com/arihajamil
-- **LinkedIn:** https://www.linkedin.com/in/ariha-jamil-0a92813b6/
+- **LinkedIn:** https://www.linkedin.com/in/ariha-jamil
 - **Email:** arihajamil.33@gmail.com
 
 ---
