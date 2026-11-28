@@ -1,65 +1,116 @@
-<h1 align="center">Ariha Jamil</h1>
+# 👩‍💻 Hi, I'm Ariha Jamil
 
-<p align="center">
-  <b>Data Science &amp; Machine Learning · Python · RAG</b><br/>
-  BS Information Technology graduate from Lahore, Pakistan — I build ML applications end to end: training the model, then deploying it as a live API or web app.
-</p>
+### Data Science & Machine Learning Enthusiast | Python Developer
 
-- 🔭 Featured build: [AI Study Assistant](https://ai-study-assistant-ctvg.onrender.com) — upload PDF notes, ask questions, get auto-generated MCQ quizzes
-- 🌱 Currently exploring: model deployment, FastAPI services, and LLM-powered apps
-- 💼 Open to: Data Scientist / ML Engineer / Python Developer roles
-- 📫 Reach me: **arihajamil.33@gmail.com** · [LinkedIn](https://www.linkedin.com/in/ariha-jamil-0a92813b6)
+I'm a BS Information Technology student at the **University of the Punjab**, passionate about Data Science, Machine Learning, and Artificial Intelligence.
+
+I enjoy transforming raw data into meaningful insights and building intelligent applications using Python and modern AI technologies.
+
+I'm continuously improving my skills through hands-on projects, practical implementations, and problem-solving.
 
 ---
 
-### 🚀 Featured Project
+### 🚀 About Me
 
-**[AI Study Assistant](https://github.com/arihajamil/ai-study-assistant)** · [Live demo](https://ai-study-assistant-ctvg.onrender.com) _(free tier — first load takes 30–60 seconds)_
+- 🎓 BS Information Technology — University of the Punjab
+- 📊 Interested in Data Science, Machine Learning, and AI
+- 🐍 Working with Python for data analysis and predictive modeling
+- 🤖 Exploring Generative AI, RAG, and LLM-powered applications
+- 🌱 Currently improving my skills in model deployment and backend development
+- 💼 Interested in Data Science, Machine Learning, and Python Development opportunities
 
-A complete RAG pipeline: PDF parsing → text embeddings stored in FAISS for semantic search → Google Gemini for answers and auto-generated MCQ quizzes. UI built with Gradio, deployed on Render.
+---
 
-### 📌 Projects
+### 🛠️ Technical Skills
 
-| Project | What it is |
+**Programming Languages**
+- Python
+
+**Data Science & Analysis**
+- NumPy
+- Pandas
+- Matplotlib
+- Seaborn
+- Exploratory Data Analysis (EDA)
+
+**Machine Learning & Deep Learning**
+- Scikit-learn
+- Regression & Classification
+- Model Evaluation
+- Feature Engineering
+- PyTorch
+
+**AI & Generative AI**
+- Gemini API
+- Retrieval-Augmented Generation (RAG)
+- Embeddings
+- FAISS
+
+**Backend & Deployment**
+- Flask
+- FastAPI
+- Gradio
+- Docker
+- REST APIs
+
+**Tools & Platforms**
+- Git & GitHub
+- Jupyter Notebook
+- Google Colab
+- VS Code
+
+---
+
+### 📌 Featured Projects
+
+| Project | Description |
 |---|---|
-| **[Titanic Survival Prediction API](https://github.com/arihajamil/titanic-survival-prediction-api)** | ML model served as a REST API — FastAPI + Docker on Render, [Swagger docs](https://titanic-survival-prediction-api.onrender.com/docs) |
-| **[Heart Disease Prediction](https://github.com/arihajamil/heart-disease-prediction-flask)** | Classification model on patient health data + interactive Flask app |
-| **[Data Science Practice](https://github.com/arihajamil/data-science-practice)** | 20 hands-on tasks: NumPy, Pandas, visualization, EDA, preprocessing, PyTorch |
-| **[Titanic EDA](https://github.com/arihajamil/titanic-eda)** | Exploratory Data Analysis of the Titanic dataset |
-| **[Airline Passengers Time Series](https://github.com/arihajamil/airline-passengers-time-series)** | Trend &amp; seasonality analysis with Python and Pandas |
-
-### 🛠️ Tech Stack
-
-<p align="center">
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
-  <img alt="Pandas" src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white" />
-  <img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white" />
-  <img alt="Scikit-learn" src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white" />
-  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white" />
-  <img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white" />
-</p>
-
-<p align="center">
-  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" />
-  <img alt="Flask" src="https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white" />
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" />
-  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" />
-  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" />
-  <img alt="Render" src="https://img.shields.io/badge/Render-0B7A63?style=flat" />
-</p>
-
-<p align="center">
-  <img alt="RAG" src="https://img.shields.io/badge/RAG-0B7A63?style=flat" />
-  <img alt="FAISS" src="https://img.shields.io/badge/FAISS_(Vector_Search)-0B7A63?style=flat" />
-  <img alt="Gemini API" src="https://img.shields.io/badge/Google_Gemini_API-0B7A63?style=flat" />
-  <img alt="Gradio" src="https://img.shields.io/badge/Gradio-0B7A63?style=flat" />
-  <img alt="Embeddings" src="https://img.shields.io/badge/Text_Embeddings-0B7A63?style=flat" />
-</p>
-
-**ML &amp; Data:** Python · Pandas · NumPy · Scikit-learn · Matplotlib · Seaborn · Jupyter
-**AI &amp; LLM:** Gemini API · Embeddings · FAISS · RAG
-**Backend &amp; Deploy:** FastAPI · Flask · Gradio · Docker · Render · Git
+| 🤖 AI Study Assistant | AI-powered application that answers questions and generates MCQ quizzes from PDF notes using RAG. |
+| ❤️ Heart Disease Prediction | Machine Learning classification system with a Flask-based web application for heart disease risk screening. |
+| 🚢 Titanic Survival Prediction API | Machine Learning prediction API developed using FastAPI and Docker. |
+| 📊 Data Science Practice | Hands-on practice covering NumPy, Pandas, Data Visualization, EDA, preprocessing, and Machine Learning. |
+| 📈 Time Series Analysis | Analysis of airline passenger data using Python and Pandas. |
+| 🚢 Titanic EDA | Exploratory Data Analysis, data cleaning, visualization, and survival analysis. |
 
 ---
 
-<p align="center"><i>Everything above is built, deployed and public — the live demo link actually works. ⭐</i></p>
+### 🎓 Education
+
+**Bachelor of Science in Information Technology (BS-IT)**
+
+University of the Punjab
+
+- Currently in 8th Semester
+- Expected Graduation: 2027
+
+---
+
+### 🏅 Certifications
+
+- Azure AI Fundamentals
+
+---
+
+### 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=arihajamil&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=arihajamil&layout=compact&theme=tokyonight&hide_border=true)
+
+---
+
+### 📫 Connect With Me
+
+- **GitHub:** https://github.com/arihajamil
+- **LinkedIn:** https://www.linkedin.com/in/ariha-jamil-0a92813b6/
+- **Email:** arihajamil.33@gmail.com
+
+---
+
+### 💡 My Goal
+
+To continuously learn, build practical solutions, and grow as a Data Science and Machine Learning professional.
+
+**"Learning by building, growing through experience."**
+
+⭐ Thanks for visiting my profile!
