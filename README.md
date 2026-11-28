@@ -12,7 +12,7 @@ I'm continuously improving my skills through hands-on projects, practical implem
 
 ### 🚀 About Me
 
-- 🎓 BS Information Technology — University of the Punjab
+- 🎓 BS Information Technology ; University of the Punjab
 - 📊 Interested in Data Science, Machine Learning, and AI
 - 🐍 Working with Python for data analysis and predictive modeling
 - 🤖 Exploring Generative AI, RAG, and LLM-powered applications
